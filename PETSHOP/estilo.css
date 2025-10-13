@@ -1,0 +1,183 @@
+/*GERAL*/
+*{
+    font-family: sans-serif;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.destaque{
+    font-style: italic;
+    font-weight: 700;
+}
+
+/*1° SEÇÃO*/
+.banner-topo{
+    background-image: url("img/banner-topo.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    padding: 120px 80px;
+}
+.container-nome-logo{
+    max-width: 250px;
+    color: #3C184E;
+}
+.nome-pet-shop{
+    font-size: 35px;
+    margin: 0 0 5px 0;
+    display: inline; 
+}
+.nome-pet-shop img{
+    width: 30px;
+    margin-right: 5px;
+}
+.slogan-pet-shop{
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
+.container-titulo-topo{
+    max-width: 1024px;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 70px auto 0 auto;
+    background-color: #ffffffc4;
+    box-shadow: 0 8px 32px #1f26875e;
+}
+.titulo-topo{
+    font-size: 60px;
+    color: #3c184e;
+    text-align: center;
+    font-weight: 800;
+    margin: 0 0 40px 0;
+}
+.link-fale-conosco{
+    width: 200px;
+    padding: 10px 25px 10px 25px;
+    margin: 0 auto 0 auto;
+    border-radius: 10px;
+    background-color: #3C184E;
+    font-size: 20px;
+    text-align: center;
+}
+.link-fale-conosco a{
+    color: #ffffff;
+}
+.link-fale-conosco img{
+    width: 20px;
+}
+/*FIM DA 1° SEÇÃO*/
+
+/*2° SEÇÃO-SERVIÇOS*/
+.container{
+    width: 100%;
+    padding: 120px 80px 120px 80px;
+}
+.container h3{
+    font-size: 36px;
+    color: #3C184E;
+    text-align: center;
+    margin: 0 0 45px 0;
+}
+.box-servicos{
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    color: #3C184E;
+}
+.box-servicos ul li{
+    font-size: 20px;
+    margin: 0 0 20px 0;
+}
+.box-servicos-img{
+    max-width: 800px;
+    margin: 0 auto 0 auto;
+    text-align: center;
+}
+.box-servicos-img img{
+    border-radius: 5px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+/*FIM DA 2° SEÇÃO-SERVIÇOS*/
+
+/*SEÇÕES FAIXAS*/
+.faixa{
+    padding: 120px 80px 120px 80px;
+    background-color: #3C184E;
+    text-align: center;
+}
+.text-faixa{
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+}
+.faixa a{
+    text-decoration: none;
+    margin: 0 20px 0 20px;
+}
+.faixa a img{
+    width: 50px;
+    height: 50px;
+}
+/*FIM DAS SEÇÕES FAIXAS*/
+
+/*SEÇÃO MARCAS*/
+.marcas{
+    width: 100%;
+    padding: 120px 80px 120px 80px;
+}
+.marcar h3{
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px 0;
+}
+.container-marcas{
+    max-width: 800px;
+    margin: 0 auto 0 auto;
+}
+.container-marcas img{
+    width: 148px;
+    height: 148px;
+    margin: 0 15px 0 15px;
+}
+/*FIM DA SEÇÃO MARCAS*/
+
+/*SEÇÃO LOCALIZAÇÃO*/
+.onde-estamos{
+    width: 100%;
+    padding: 120px 80px 120px 80px;
+    text-align: center;
+}
+.onde-estamos h3{
+    font-size: 36px;
+    color: #3C184E;
+    text-align: center;
+    margin: 0 0 45px 0;
+}
+.onde-estamos p{
+    font-size: 20px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px 0;
+}
+.mapa{
+    width: 800px;
+    height: 450px;
+}
+/*FIM DA SEÇÃO LOCALIZAÇÃO*/
+
+/*RODAPE*/
+.rodape{
+    width: 100%;
+    padding: 10px 0;
+    background-color: #3C184E;
+}
+.text-rodape{
+    color: #fff;
+    font-size: 12px;
+    text-align: center;
+}
+/*PAREI EM ESPECIFICAÇÕES DO LAYOLT E IA PRA FAIXA https://www.devmedia.com.br/quest/etapa.php?id=207*/
